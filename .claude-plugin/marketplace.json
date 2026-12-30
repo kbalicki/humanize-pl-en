@@ -1,0 +1,11 @@
+{
+  "name": "humanize-pl-en",
+  "owner": { "name": "Krzysztof Balicki", "url": "https://github.com/kbalicki" },
+  "plugins": [
+    {
+      "name": "humanize-pl-en",
+      "source": "./",
+      "description": "Edits Polish and English prose that sounds machine-made so it reads like its author, without changing the facts."
+    }
+  ]
+}

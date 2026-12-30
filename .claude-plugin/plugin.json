@@ -1,0 +1,8 @@
+{
+  "name": "humanize-pl-en",
+  "description": "Edits Polish and English prose that sounds machine-made so it reads like its author, without changing the facts.",
+  "version": "1.0.0",
+  "author": { "name": "Krzysztof Balicki", "url": "https://github.com/kbalicki" },
+  "repository": "https://github.com/kbalicki/humanize-pl-en",
+  "license": "MIT"
+}
