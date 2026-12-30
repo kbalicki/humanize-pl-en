@@ -28,7 +28,16 @@ git clone https://github.com/kbalicki/humanize-pl-en
 cp -r humanize-pl-en/skills/humanize-pl-en ~/.claude/skills/
 ```
 
-Other agents: put `skills/humanize-pl-en` where your agent looks for skills. It is plain Markdown, with no scripts.
+Other agents: put `skills/humanize-pl-en` where your agent looks for skills. The skill is plain Markdown, with no
+scripts of its own.
+
+To keep a copy inside a shared project, use `sync-to.sh`. It copies the skill with its license files and shows the
+differences; with `--check` it only compares:
+
+```
+./sync-to.sh ~/project/.claude/skills
+./sync-to.sh ~/project/.claude/skills --check
+```
 
 ## Use
 
